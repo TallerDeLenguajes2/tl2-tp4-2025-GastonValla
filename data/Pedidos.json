@@ -1,0 +1,32 @@
+[
+  {
+    "numeroPedido": 1,
+    "observacionPedido": "hamborgesa",
+    "cadeteAsignado": null,
+    "estadoPedido": 0
+  },
+  {
+    "numeroPedido": 2,
+    "observacionPedido": "cafeconleche",
+    "cadeteAsignado": null,
+    "estadoPedido": 0
+  },
+  {
+    "numeroPedido": 3,
+    "observacionPedido": "cafecontortilla",
+    "cadeteAsignado": {
+      "idCadete": 1,
+      "nombreCadete": "alejandro",
+      "contrasenaCadete": "alejandro1",
+      "direccionCadete": "casadeale",
+      "telefonoCadete": 2
+    },
+    "estadoPedido": 1
+  },
+  {
+    "numeroPedido": 4,
+    "observacionPedido": "azucar",
+    "cadeteAsignado": null,
+    "estadoPedido": 0
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "nombreCadeteria": "LaMorocha",
+    "contrasenaCadeteria": "LaMorocha1",
+    "telefonoCadeteria": 1,
+    "listaCadetesCadeteria": [],
+    "totalPedidos": []
+  },
+  {
+    "nombreCadeteria": "ateneo",
+    "contrasenaCadeteria": "ateneo1",
+    "telefonoCadeteria": 4,
+    "listaCadetesCadeteria": [],
+    "totalPedidos": []
+  },
+  {
+    "nombreCadeteria": "cosas del campo",
+    "contrasenaCadeteria": "cosas del campo1",
+    "telefonoCadeteria": 19,
+    "listaCadetesCadeteria": [],
+    "totalPedidos": []
+  }
+]
